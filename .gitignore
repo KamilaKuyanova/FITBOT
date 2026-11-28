@@ -15,3 +15,6 @@ yarn-error.log*
 fitapplication/ 
 .neteragen/
 *.mp4
+
+# Editor state
+.neteragen/
